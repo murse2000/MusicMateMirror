@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">뮤직메이트 미러</string>
+    <string name="mirror_service_name">화면 미러링</string>
+    <string name="mirror_notification_title">화면 미러링 중</string>
+    <string name="mirror_notification_text">휴대전화 화면을 차량 화면에 표시하고 있습니다.</string>
+    <string name="mirror_stop">종료</string>
+    <string name="mirror_waiting">휴대전화에서 화면 공유를 승인해 주세요.\n승인하면 이 화면에 휴대전화 화면이 표시됩니다.</string>
+    <string name="mirror_denied">화면 공유가 거부됐습니다.\n휴대전화에서 승인한 뒤 아래 다시 연결을 눌러 주세요.</string>
+    <string name="mirror_error">화면 공유를 시작하지 못했습니다.\n다시 연결을 눌러 주세요.</string>
+    <string name="mirror_retry">다시 연결</string>
+    <string name="mirror_back">뒤로</string>
+    <string name="mirror_home">홈</string>
+    <string name="mirror_accessibility_label">화면 미러링 터치</string>
+    <string name="mirror_accessibility_description">차량 화면에서 누른 위치를 휴대전화에 전달해 화면을 조작할 수 있게 합니다. 화면 내용은 읽지 않습니다.</string>
+</resources>
