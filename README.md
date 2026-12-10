@@ -14,6 +14,10 @@
 
 APK로 직접 설치한 앱이 차량 화면에 표시되지 않으면, 휴대전화의 Android Auto 개발자 설정에서 **알 수 없는 소스**를 허용해야 할 수 있습니다. [Android Auto 테스트 앱 표시 안내](https://developer.android.com/training/cars/testing#allow-unknown-sources)
 
+## 자동 업데이트
+
+앱을 실행하면 이 저장소의 최신 GitHub 릴리스를 자동으로 확인합니다. 새 버전이 있으면 변경 내역을 보여 주고 APK를 자동으로 내려받아 설치 화면을 실행합니다. 설치 자체는 Android 정책상 시스템 설치 확인 화면에서 직접 눌러야 합니다. 처음 한 번은 설정에서 이 앱의 설치 허용을 켜야 할 수 있습니다. **나중에**를 누르면 그 버전은 다시 알리지 않습니다.
+
 ## 빌드
 
 JDK 17과 Android SDK가 필요합니다. `ANDROID_HOME` 환경 변수나 `local.properties`의 `sdk.dir`로 SDK 위치를 지정합니다.
